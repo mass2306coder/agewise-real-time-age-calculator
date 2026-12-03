@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#160817" />
+  <meta name="description" content="A precise, privacy-first age calculator. Calculate your exact age, compare birthdays, track baby age and celebrate completed milestones." />
+  <title>Agewise Calculator — Exact Age</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="index.html" aria-label="Agewise home"><span class="brand-mark">a</span><span><b>AGEWISE</b><small>YOUR TIME, CLEARLY.</small></span></a>
+    <nav><a href="index.html">Home</a><a href="#calculator">Calculator</a><a href="#features">Features</a><a href="#how-it-works">How it works</a></nav>
+    <a class="github-link" href="https://github.com/nith2003m/agewise-calculator" target="_blank" rel="noreferrer"><span>↗</span> GitHub project</a>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR PERSONAL TIMEKEEPER</div>
+        <h1>Every year has a story.<br><span>Know yours.</span></h1>
+        <p class="hero-lead">A beautifully precise age calculator. See your age down to the second, discover your next birthday, and celebrate the milestones you have reached.</p>
+        <div class="hero-pills"><span>✦ Calendar-accurate</span><span>◈ Private by design</span><span>⌁ Live updates</span></div>
+      </div>
+      <aside class="hero-stat">
+        <div class="stat-top"><span>YOUR TIME, SO FAR</span><span class="live-dot">LIVE</span></div>
+        <div class="stat-number" id="heroYears">—<small>years</small></div>
+        <div class="stat-caption" id="heroSummary">Your story, counted precisely.</div>
+        <div class="stat-divider"></div>
+        <div class="stat-bottom"><span><b id="heroDays">—</b><small>total days</small></span><span><b id="heroNext">—</b><small>days to birthday</small></span></div>
+        <div class="stat-orbit orbit-a"></div><div class="stat-orbit orbit-b"></div>
+      </aside>
+    </section>
+
+    <section id="calculator" class="workspace panel">
+      <div class="section-heading"><div><div class="eyebrow">THE CALCULATOR</div><h2>Make every day count.</h2></div><span class="privacy-note"><span>⌑</span> Calculations stay on this device</span></div>
+      <div class="tabs" role="tablist" aria-label="Calculator modes">
+        <button class="tab active" data-mode="exact" role="tab" aria-selected="true"><span>◎</span> Exact age</button>
+        <button class="tab" data-mode="compare" role="tab" aria-selected="false"><span>♧</span> Compare</button>
+        <button class="tab" data-mode="baby" role="tab" aria-selected="false"><span>✿</span> Baby age</button>
+        <button class="tab" data-mode="eligibility" role="tab" aria-selected="false"><span>✓</span> Eligibility</button>
+      </div>
+
+      <div class="input-area">
+        <div class="mode-description" id="modeDescription">Enter your date of birth to calculate your exact age.</div>
+        <div id="fields" class="fields"></div>
+        <div class="form-options" id="formOptions">
+          <label class="switch-label"><input type="checkbox" id="useToday" checked><span class="switch"></span> Use today's date</label>
+          <label class="switch-label"><input type="checkbox" id="includeTime"><span class="switch"></span> Include time</label>
+        </div>
+        <div class="form-actions"><button class="primary-btn" id="calculateBtn">Calculate age <span>→</span></button><button class="text-btn" id="resetBtn">Reset</button></div>
+        <p class="error" id="error" role="alert"></p>
+      </div>
+
+      <div id="result" class="result-card empty" aria-live="polite">
+        <div class="empty-icon">✧</div><h3>Your exact age appears here</h3><p>Choose a date of birth and calculate to reveal your timeline.</p>
+      </div>
+    </section>
+
+    <section id="features" class="feature-section">
+      <div class="section-heading"><div><div class="eyebrow">MORE THAN A NUMBER</div><h2>Time, in every detail.</h2></div><p class="section-intro">Useful details, thoughtful extras, and a little perspective on the time you've lived.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon">◷</span><h3>Exact breakdown</h3><p>Years, months, days and total time — calculated with real calendar dates.</p></article>
+        <article class="feature-card"><span class="feature-icon">✦</span><h3>Birthday countdown</h3><p>See how long until your next birthday, updated as time moves.</p></article>
+        <article class="feature-card"><span class="feature-icon">⌑</span><h3>Privacy first</h3><p>Your date of birth stays in your browser. No account or server upload.</p></article>
+        <article class="feature-card"><span class="feature-icon">♧</span><h3>Compare ages</h3><p>Compare two birthdays and see the exact difference between them.</p></article>
+        <article class="feature-card"><span class="feature-icon">✿</span><h3>Milestone celebrations</h3><p>Celebrate the most recent 1,000-day milestone you have reached.</p></article>
+        <article class="feature-card"><span class="feature-icon">⌁</span><h3>Responsive by design</h3><p>A clean experience across desktop, tablet and mobile screens.</p></article>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="how panel">
+      <div class="eyebrow">SIMPLE, BY DESIGN</div><h2>Three steps. One clear answer.</h2>
+      <div class="steps"><div><b>01</b><h3>Choose a date</h3><p>Enter a birth date using the date picker.</p></div><div><b>02</b><h3>Set your moment</h3><p>Calculate up to today or choose another date.</p></div><div><b>03</b><h3>Explore your time</h3><p>See your exact age, totals and birthday countdown.</p></div></div>
+    </section>
+    <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">a</span><span><b>AGEWISE</b><small>YOUR TIME, CLEARLY.</small></span></a><p>Made with care · Runs entirely in your browser</p><a href="#top" class="back-top">Back to top ↑</a></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
