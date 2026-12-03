@@ -71,3 +71,9 @@
   .creator-info p{font-size:12px}
   .final-cta p{font-size:13px}
 }
+/* Add more breathing room before How It Works steps */
+@media (min-width: 901px) {
+  .how-panel {
+    column-gap: 110px;
+  }
+}
