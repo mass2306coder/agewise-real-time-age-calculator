@@ -12,3 +12,62 @@
 @media(max-width:700px){.container{width:min(100% - 34px,1160px)}.nav-wrap{height:72px}.main-nav{display:none}.hero{grid-template-columns:1fr;padding-top:62px;padding-bottom:70px;gap:55px}.hero h1{font-size:clamp(46px,10vw,60px)}.hero-description{font-size:14px}.hero-visual{min-height:380px}.preview-card{width:min(100%,430px)}.note-top{right:-4px;top:12px}.note-bottom{left:-2px;bottom:4px}.strip-inner{grid-template-columns:1fr;gap:13px;padding:25px 0}.strip-inner strong{font-size:19px}.section{padding-top:70px;padding-bottom:65px}.section-heading{align-items:start;flex-direction:column;gap:13px}.section-heading h2{font-size:29px}.feature-grid{grid-template-columns:repeat(2,1fr);gap:10px}.feature-card{padding:18px;min-height:190px}.how-panel{grid-template-columns:1fr;gap:26px;padding:27px}.how-copy h2{font-size:32px}.creator-grid{grid-template-columns:1fr}.final-cta{margin-bottom:55px;padding:26px;align-items:flex-start;flex-direction:column}.footer-inner{padding:22px 0;flex-wrap:wrap}.footer-inner>p{order:3;width:100%}}
 @media(max-width:440px){.brand-mark{width:38px;height:38px}.brand-copy strong{font-size:12px}.brand-copy small{font-size:8px}.nav-cta{font-size:10px;padding:10px 12px}.hero{padding-top:50px}.hero h1{font-size:45px;letter-spacing:-2px}.hero-actions{align-items:stretch}.hero-actions .button{width:100%}.trust-points{gap:11px}.trust-points span{font-size:9px}.hero-visual{min-height:350px}.preview-card{padding:20px}.preview-age{font-size:57px}.floating-note{padding:9px 10px}.floating-note b{font-size:9px}.floating-note small{font-size:8px}.note-top{right:-8px}.note-bottom{left:-8px}.feature-grid{grid-template-columns:1fr}.feature-card{min-height:auto}.creator-card{padding:18px;gap:14px}.avatar{width:56px;height:56px;flex-basis:56px;border-radius:18px}.creator-info h3{font-size:17px}.footer-links{gap:13px}.footer-links a{font-size:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Readability refinements: larger supporting text without changing the visual hierarchy. */
+.main-nav a,.footer-links a{font-size:14px}
+.nav-cta{font-size:14px}
+.hero-description{font-size:17px;line-height:1.85}
+.button{font-size:14px}
+.trust-points span{font-size:13px}
+.preview-caption{font-size:12px}
+.preview-label{font-size:10px}
+.preview-stats small{font-size:11px}
+.calendar-head,.calendar-foot{font-size:10px}
+.floating-note b{font-size:11px}
+.floating-note small{font-size:10px}
+.strip-kicker{font-size:10px}
+.strip-inner p{font-size:15px;line-height:1.85}
+.section-heading>p{font-size:14px;line-height:1.85}
+.feature-card h3{font-size:15px}
+.feature-card p{font-size:13px;line-height:1.8}
+.how-panel{column-gap:88px}
+.how-copy>p{font-size:15px;line-height:1.85}
+.text-link{font-size:14px}
+.step b{font-size:14px}
+.step p{font-size:13px;line-height:1.8}
+.creator-role{font-size:10px}
+.creator-info p{font-size:13px;line-height:1.75}
+.creator-info>a{font-size:13px}
+.final-cta p{font-size:14px;line-height:1.8}
+.footer-inner>p{font-size:12px}
+.footer-links a{font-size:12px}
+
+/* Creator portraits: local photos replace the initials when supplied. */
+.avatar{position:relative;overflow:hidden}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:inherit}
+.avatar>span{position:relative;z-index:1;pointer-events:none}
+
+@media(max-width:900px){
+  .how-panel{column-gap:48px}
+}
+@media(max-width:700px){
+  .hero-description{font-size:16px}
+  .strip-inner p{font-size:14px}
+  .section-heading>p{font-size:14px}
+  .how-panel{column-gap:0;row-gap:32px}
+  .how-copy>p{font-size:14px}
+  .step p{font-size:13px}
+  .creator-info p{font-size:13px}
+}
+@media(max-width:440px){
+  .main-nav a,.footer-links a{font-size:12px}
+  .nav-cta{font-size:12px}
+  .hero-description{font-size:15px}
+  .trust-points span{font-size:11px}
+  .feature-card p{font-size:13px}
+  .step b{font-size:13px}
+  .step p{font-size:12px}
+  .creator-info p{font-size:12px}
+  .final-cta p{font-size:13px}
+}
