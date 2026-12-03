@@ -115,7 +115,7 @@ The project is published with GitHub Pages from the `main` branch and the reposi
           <img src="https://github.com/nith2003m.png" width="112" alt="Nithish's GitHub avatar" />
           <br /><strong>Nithish</strong>
         </a>
-        <br />Project creator · Development
+        <br />Project creator · Bioinformatics
         <br /><a href="https://github.com/nith2003m">@nith2003m</a>
       </td>
       <td align="center" width="50%">
@@ -123,7 +123,7 @@ The project is published with GitHub Pages from the `main` branch and the reposi
           <img src="https://github.com/mass2306coder.png" width="112" alt="Masha's GitHub avatar" />
           <br /><strong>Masha</strong>
         </a>
-        <br />Project collaborator · Bioinformatics
+        <br />Project creator · Bioinformatics
         <br /><a href="https://github.com/mass2306coder">@mass2306coder</a>
       </td>
     </tr>
