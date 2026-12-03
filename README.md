@@ -1,3 +1,11 @@
+## 🚀 Live Demo
+
+### [✨ Open Agewise – Real-Time Age Calculator](https://nith2003m.github.io/agewise-real-time-age-calculator/)
+
+Try the calculator directly:
+
+[Open Calculator](https://nith2003m.github.io/agewise-real-time-age-calculator/calculator.html)
+
 # Agewise — Exact Age Calculator
 
 Agewise is a responsive, privacy-first age calculator built with HTML, CSS and vanilla JavaScript. It combines a burgundy-and-rose visual identity, Montserrat typography, precise calendar calculations and a live elapsed-time recorder.
