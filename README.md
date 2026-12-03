@@ -28,10 +28,16 @@
 
 The interface pairs a deep burgundy-to-rose palette with Montserrat typography, soft gradients and subtle glass-inspired surfaces. The project is built with **HTML, CSS and vanilla JavaScript**—with no framework, account or backend required.
 
+## 🚀 Try it
+
 <div align="center">
-  <a href="https://nith2003m.github.io/agewise-real-time-age-calculator/">🌐 Visit the website</a>
-  &nbsp; · &nbsp;
-  <a href="https://nith2003m.github.io/agewise-real-time-age-calculator/calculator.html">🧮 Go straight to the calculator</a>
+  <a href="https://nith2003m.github.io/agewise-real-time-age-calculator/">
+    <img src="https://img.shields.io/badge/OPEN%20THE%20INTRODUCTION%20PAGE-9b285d?style=for-the-badge" alt="Open introduction page" />
+  </a>
+  <br /><br />
+  <a href="https://nith2003m.github.io/agewise-real-time-age-calculator/calculator.html">
+    <img src="https://img.shields.io/badge/USE%20THE%20AGE%20CALCULATOR-cb3d83?style=for-the-badge" alt="Use Agewise" />
+  </a>
 </div>
 
 ## 🌸 What you can do
@@ -49,18 +55,6 @@ The interface pairs a deep burgundy-to-rose palette with Montserrat typography, 
 | **Responsive interface** | Adapts to desktop, tablet and mobile screens. |
 
 > **Date handling:** The calculator uses calendar arithmetic for years, months and days rather than estimating age by dividing the total number of days by 365.25. Date entry is validated with four-digit years (1000–9999).
-
-## 🚀 Try it
-
-<div align="center">
-  <a href="https://nith2003m.github.io/agewise-real-time-age-calculator/">
-    <img src="https://img.shields.io/badge/OPEN%20THE%20INTRODUCTION%20PAGE-9b285d?style=for-the-badge" alt="Open introduction page" />
-  </a>
-  <br /><br />
-  <a href="https://nith2003m.github.io/agewise-real-time-age-calculator/calculator.html">
-    <img src="https://img.shields.io/badge/USE%20THE%20AGE%20CALCULATOR-cb3d83?style=for-the-badge" alt="Use Agewise" />
-  </a>
-</div>
 
 ## 🛠️ Run locally
 
